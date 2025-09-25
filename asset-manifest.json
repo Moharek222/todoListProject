@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/todoListProject/static/css/main.30a02baa.css",
+    "main.js": "/todoListProject/static/js/main.3d30a496.js",
+    "static/js/453.aec2852f.chunk.js": "/todoListProject/static/js/453.aec2852f.chunk.js",
+    "static/media/EpundaSlab-Italic.ttf": "/todoListProject/static/media/EpundaSlab-Italic.f83115afcf73155a5887.ttf",
+    "static/media/EpundaSlab-Black.ttf": "/todoListProject/static/media/EpundaSlab-Black.1739c03a08c9a2c1dc4f.ttf",
+    "index.html": "/todoListProject/index.html",
+    "main.30a02baa.css.map": "/todoListProject/static/css/main.30a02baa.css.map",
+    "main.3d30a496.js.map": "/todoListProject/static/js/main.3d30a496.js.map",
+    "453.aec2852f.chunk.js.map": "/todoListProject/static/js/453.aec2852f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.30a02baa.css",
+    "static/js/main.3d30a496.js"
+  ]
+}
